@@ -1,0 +1,96 @@
+<?xml version="1.0" encoding="utf-8"?>
+
+<LinearLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:padding="8dp"
+    android:orientation="vertical">
+
+    <!-- Spinner Dropdown -->
+    <Spinner
+        android:id="@+id/spinner"
+        android:layout_width="match_parent"
+        android:layout_height="63dp"
+        android:contentDescription="Select an expression"
+        android:padding="8dp"
+        android:spinnerMode="dialog" />
+
+    <!-- Camera Output Label -->
+    <TextView
+        android:id="@+id/textView"
+        android:layout_width="match_parent"
+        android:layout_height="42dp"
+        android:paddingTop="8dp"
+        android:paddingBottom="4dp"
+        android:text="Camera Output"
+        android:textAlignment="center" />
+
+    <!-- Game View -->
+
+    <!-- Directional Buttons -->
+
+    <com.example.pathfindingsimulator.GameView
+        android:id="@+id/gv_video"
+        android:layout_width="531dp"
+        android:layout_height="469dp"
+        android:layout_weight="1"
+        android:layout_gravity="center"
+        android:layout_marginBottom="8dp" />
+
+    <LinearLayout
+        android:id="@+id/up"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="horizontal"
+        android:padding="4dp">
+
+        <Button
+            android:id="@+id/Connect"
+            android:layout_width="0dp"
+            android:layout_height="48dp"
+            android:layout_weight="1"
+            android:minHeight="48dp"
+            android:minWidth="48dp"
+            android:text="Connect" />
+
+        <Button
+            android:id="@+id/LEFT"
+            android:layout_width="0dp"
+            android:layout_height="48dp"
+            android:layout_weight="1"
+            android:minHeight="48dp"
+            android:minWidth="48dp"
+            android:text="Left" />
+
+        <Button
+            android:id="@+id/DOWN"
+            android:layout_width="0dp"
+            android:layout_height="48dp"
+            android:layout_weight="1"
+            android:minHeight="48dp"
+            android:minWidth="48dp"
+            android:text="Down" />
+
+        <Button
+            android:id="@+id/RIGHT"
+            android:layout_width="0dp"
+            android:layout_height="48dp"
+            android:layout_weight="1"
+            android:minHeight="48dp"
+            android:minWidth="48dp"
+            android:text="Right" />
+
+        <Button
+            android:id="@+id/UP"
+            android:layout_width="0dp"
+            android:layout_height="48dp"
+            android:layout_weight="1"
+            android:minHeight="48dp"
+            android:minWidth="48dp"
+            android:text="Up" />
+    </LinearLayout>
+
+
+</LinearLayout>
