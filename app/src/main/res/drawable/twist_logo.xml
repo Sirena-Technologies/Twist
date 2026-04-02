@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="24dp"
+    android:height="24dp"
+    android:viewportWidth="24"
+    android:viewportHeight="24">
+    
+    <!-- Eyes background (white) -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M6,12 A4,4 0 1,1 14,12 A4,4 0 1,1 6,12 M16,12 A4,4 0 1,1 24,12 A4,4 0 1,1 16,12"/>
+    
+    <!-- Eyes outline (black) -->
+    <path
+        android:fillColor="#000000"
+        android:pathData="M10,12 A2,2 0 1,1 10,12.1 M20,12 A2,2 0 1,1 20,12.1"/>
+</vector> 

@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto" android:paddingLeft="0sp" android:paddingTop="0sp" android:paddingRight="0sp" android:paddingBottom="0sp" android:layout_width="match_parent" android:layout_height="match_parent">
+    <com.example.pathfindingsimulator.SparseView android:id="@+id/sparse" android:layout_width="match_parent" android:layout_height="match_parent" android:layout_above="@+id/dijkstra" android:layout_below="@+id/rezultate"/>
+    <Button android:id="@+id/start" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="START" android:layout_alignParentLeft="true" android:layout_alignParentTop="true"/>
+    <Button android:id="@+id/stop" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="STOP" android:layout_toLeftOf="@+id/vertex" android:layout_alignParentTop="true"/>
+    <Button android:id="@+id/vertex" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="VERTEX" android:layout_alignParentTop="true" android:layout_centerHorizontal="true"/>
+    <Button android:id="@+id/edge" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="EDGE" android:layout_toRightOf="@+id/vertex" android:layout_alignParentTop="true"/>
+    <TextView android:id="@+id/rezultate" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_below="@+id/start" android:layout_alignRight="@+id/edge" android:layout_alignParentLeft="true"/>
+    <Button android:id="@+id/dijkstra" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="Dijkstra" android:layout_toLeftOf="@+id/edge" android:layout_alignParentLeft="true" android:layout_alignParentBottom="true"/>
+    <Button android:id="@+id/astar" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="A* (A Star)" android:layout_toRightOf="@+id/dijkstra" android:layout_alignParentRight="true" android:layout_alignParentBottom="true"/>
+    <EditText android:id="@+id/weightEdge" android:layout_width="wrap_content" android:layout_height="wrap_content" android:ems="10" android:layout_toRightOf="@+id/edge" android:layout_alignParentTop="true" android:layout_alignParentRight="true" android:inputType="numberDecimal"/>
+</RelativeLayout>
